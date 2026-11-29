@@ -27,7 +27,7 @@
       <h3><samp>01</samp> &nbsp; Quiet Mile</h3>
       <p>An endless procedural drive through a generated 3D landscape.</p>
       <p><sub><samp>THREE.JS / PROCEDURAL GENERATION</samp></sub></p>
-      <p><a href="https://roads.nord-fjell.com"><samp>[ DRIVE → ]</samp></a></p>
+      <p><a href="https://netgraniz.github.io/roads/"><samp>[ DRIVE → ]</samp></a></p>
     </td>
   </tr>
   <tr>
@@ -59,7 +59,7 @@
   <h3><samp>02</samp> &nbsp; Trip Cost</h3>
   <p>Route, fuel, toll and per-person travel budget planning.</p>
   <p><sub><samp>TRAVEL / CALCULATOR</samp></sub></p>
-  <p><a href="https://trip.nord-fjell.com"><samp>[ PLAN → ]</samp></a></p>
+  <p><a href="https://netgraniz.github.io/tripcalc/"><samp>[ PLAN → ]</samp></a></p>
 </td>
 <td width="50%" valign="top">
   <h3><samp>03</samp> &nbsp; Photo OCR</h3>
