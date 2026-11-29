@@ -65,7 +65,7 @@
   <h3><samp>03</samp> &nbsp; Photo OCR</h3>
   <p>Extract and clean text from images locally in the browser.</p>
   <p><sub><samp>OCR / LOCAL PROCESSING</samp></sub></p>
-  <p><a href="https://ocr.nord-fjell.com"><samp>[ RECOGNISE → ]</samp></a></p>
+  <p><a href="https://netgraniz.github.io/Photo-OCR/"><samp>[ RECOGNISE → ]</samp></a></p>
 </td>
 </tr>
 <tr>
