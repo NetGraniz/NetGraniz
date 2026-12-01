@@ -1,3 +1,4 @@
+
 <p align="center">
   <img src="cover.gif" width="100%" alt="NetGraniz — independent software projects. Pixel art desk with a CRT computer overlooking a Nordic night landscape.">
 </p>
@@ -17,9 +18,8 @@
   <img src="about-00.gif" width="100%" alt="System ready. Small projects, useful depth. A slowly moving pixel loading bar reads: loading next idea.">
 </p>
 
-<h2><img src="about-01.png" width="100%" alt="01 / Play room — six games and simulations"></h2>
 
-
+<h2><img src="about-01.png" width="100%" alt="01 / Play room — games and simulations"></h2>
 
 <table>
   <tr>
@@ -41,92 +41,141 @@
 </table>
 
 
-
-
 <h2><img src="about-02.png" width="100%" alt="02 / Toolbox — browser utilities and personal web apps"></h2>
 
 <table>
-<tr>
-<td width="50%" valign="top">
-  <h3><samp>02</samp> &nbsp; Trip Cost</h3>
-  <p>Route, fuel, toll and per-person travel budget planning.</p>
-  <p><sub><samp>TRAVEL / CALCULATOR</samp></sub></p>
-  <p><a href="https://netgraniz.github.io/tripcalc/"><samp>[ PLAN → ]</samp></a></p>
-</td>
-<td width="50%" valign="top">
-  <h3><samp>03</samp> &nbsp; Photo OCR</h3>
-  <p>Extract and clean text from images locally in the browser.</p>
-  <p><sub><samp>OCR / LOCAL PROCESSING</samp></sub></p>
-  <p><a href="https://netgraniz.github.io/Photo-OCR/"><samp>[ RECOGNISE → ]</samp></a></p>
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-  <h3><samp>04</samp> &nbsp; Kin Ledger</h3>
-  <p>A private-by-default expense and salary tracker where each account can create a family workspace, plan recurring costs and keep personal income records.</p>
-  <p><sub><samp>REACT / TYPESCRIPT / CLOUDFLARE WORKERS / D1</samp></sub></p>
-  <p><a href="https://nord-fjell.com"><samp>[ OPEN LEDGER → ]</samp></a></p>
-</td>
-</tr>
+  <tr>
+    <td width="500" valign="top">
+      <h3><samp>01</samp> &nbsp; Trip Cost</h3>
+      <p>Route, fuel, toll and per-person travel budget planning.</p>
+      <p><sub><samp>TRAVEL / CALCULATOR</samp></sub></p>
+      <p><a href="https://netgraniz.github.io/tripcalc/"><samp>[ PLAN → ]</samp></a></p>
+    </td>
+    <td width="500" valign="top">
+      <h3><samp>02</samp> &nbsp; Photo OCR</h3>
+      <p>Extract and clean text from images locally in the browser.</p>
+      <p><sub><samp>OCR / LOCAL PROCESSING</samp></sub></p>
+      <p><a href="https://netgraniz.github.io/Photo-OCR/"><samp>[ RECOGNISE → ]</samp></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" width="1000" valign="top">
+      <h3><samp>03</samp> &nbsp; Kin Ledger</h3>
+      <p>A private-by-default expense and salary tracker where each account can create a family workspace, plan recurring costs and keep personal income records.</p>
+      <p><sub><samp>REACT / TYPESCRIPT / CLOUDFLARE WORKERS / D1</samp></sub></p>
+      <p><a href="https://nord-fjell.com"><samp>[ OPEN LEDGER → ]</samp></a></p>
+    </td>
+  </tr>
 </table>
 
-<h2><img src="about-03.png" width="100%" alt="03 / Desktop lab — Windows, Electron and Obsidian tools"></h2>
+
+
+<h2><img src="about-03.png" width="100%" alt="03 / Desktop lab — Windows and Obsidian tools"></h2>
 
 <table>
-<tr>
-<td width="50%" valign="top">
-  <h3><samp>01</samp> &nbsp; <a href="https://github.com/NetGraniz/NordWall">NordWall</a></h3>
-  <p>A lightweight animated wallpaper engine built specifically for Windows 11.</p>
-  <p><sub><samp>C# / WINFORMS / WEBVIEW2</samp></sub></p>
-</td>
-<td width="50%" valign="top">
-  <h3><samp>02</samp> &nbsp; <a href="https://github.com/NetGraniz/NordDisk">NordDisk</a></h3>
-  <p>A native disk temperature and activity monitor with SMART data.</p>
-  <p><sub><samp>C++ / WIN32 / HARDWARE MONITORING</samp></sub></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-  <h3><samp>03</samp> &nbsp; Obsidian utilities</h3>
-  <p><a href="https://github.com/NetGraniz/SyncedVault">SyncedVault</a> adds preview-first Dropbox sync; <a href="https://github.com/NetGraniz/SyncedTrash">SyncedTrash</a> provides a shared recoverable trash.</p>
-  <p><sub><samp>OBSIDIAN / DROPBOX / PLUGINS</samp></sub></p>
-</td>
-<td width="50%" valign="top">
-  <h3><samp>04</samp> &nbsp; Small Windows tools</h3>
-  <p><a href="https://github.com/NetGraniz/NordCursor">NordCursor</a>, <a href="https://github.com/NetGraniz/NordEye">NordEye</a>, <a href="https://github.com/NetGraniz/TerminalTyper">TerminalTyper</a> and <a href="https://github.com/NetGraniz/asus-keyboard-backlight">ASUS Keyboard Backlight</a> solve focused desktop tasks with minimal overhead.</p>
-  <p><sub><samp>C# / AUTOHOTKEY / HARDWARE CONTROL / PRODUCTIVITY</samp></sub></p>
-</td>
-</tr>
+  <tr>
+    <td colspan="2" width="1000" valign="top">
+      <h3><samp>01</samp> &nbsp; NordWall</h3>
+      <p>A lightweight animated wallpaper engine built specifically for Windows 11.</p>
+      <p><sub><samp>C# / WINFORMS / WEBVIEW2</samp></sub></p>
+      <p><a href="https://github.com/NetGraniz/NordWall"><samp>[ REPOSITORY → ]</samp></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="500" valign="top">
+      <h3><samp>02</samp> &nbsp; SyncedVault</h3>
+      <p>Preview-first Dropbox synchronisation for Obsidian vaults.</p>
+      <p><sub><samp>OBSIDIAN / DROPBOX / SYNC</samp></sub></p>
+      <p><a href="https://github.com/NetGraniz/SyncedVault"><samp>[ REPOSITORY → ]</samp></a></p>
+    </td>
+    <td width="500" valign="top">
+      <h3><samp>03</samp> &nbsp; SyncedTrash</h3>
+      <p>A shared, recoverable trash system for Obsidian.</p>
+      <p><sub><samp>OBSIDIAN / DROPBOX / FILE RECOVERY</samp></sub></p>
+      <p><a href="https://github.com/NetGraniz/SyncedTrash"><samp>[ REPOSITORY → ]</samp></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" width="1000" valign="top">
+      <h3><samp>04</samp> &nbsp; ASUS Keyboard Backlight</h3>
+      <p>A lightweight utility for ASUS keyboard backlight control.</p>
+      <p><sub><samp>WINDOWS / HARDWARE CONTROL</samp></sub></p>
+      <p><a href="https://github.com/NetGraniz/asus-keyboard-backlight"><samp>[ REPOSITORY → ]</samp></a></p>
+    </td>
+  </tr>
 </table>
+
+
 
 <h2><img src="about-04.png" width="100%" alt="04 / Minecraft engineering — Paper, Folia and Velocity systems"></h2>
 
-<table width="100%">
-<tr>
-<td width="500" valign="top">
-  <h3><samp>01</samp> &nbsp; Network &amp; access</h3>
-  <p><a href="https://github.com/NetGraniz/NordQueue">NordQueue</a> · <a href="https://github.com/NetGraniz/NordBans">NordBans</a></p>
-  <p><sub><samp>QUEUE / AUTH / PERMISSIONS / BANS</samp></sub></p>
-</td>
-<td width="500" valign="top">
-  <h3><samp>02</samp> &nbsp; Moderation &amp; communication</h3>
-  <p><a href="https://github.com/NetGraniz/NordChat">NordChat</a> · <a href="https://github.com/NetGraniz/NordCommands">NordCommands</a></p>
-  <p><sub><samp>CHAT / FILTERING / COMMAND POLICY</samp></sub></p>
-</td>
-</tr>
-<tr>
-<td width="500" valign="top">
-  <h3><samp>03</samp> &nbsp; Players &amp; world</h3>
-  <p><a href="https://github.com/NetGraniz/NordPhantoms">NordPhantoms</a> · <a href="https://github.com/NetGraniz/NordFireworks">NordFireworks</a> · <a href="https://github.com/NetGraniz/NordRegen">NordRegen</a></p>
-  <p><sub><samp>TELEPORTATION / PROTECTION / WORLD TOOLS</samp></sub></p>
-</td>
-<td width="500" valign="top">
-  <h3><samp>04</samp> &nbsp; Operations &amp; visibility</h3>
-  <p><a href="https://github.com/NetGraniz/NordControl">NordControl</a> · <a href="https://github.com/NetGraniz/NordStatus">NordStatus</a></p>
-  <p><sub><samp>CONTROL / MONITORING / SERVER UX</samp></sub></p>
-</td>
-</tr>
+<table>
+  <tr>
+    <td width="500" valign="top">
+      <h3><samp>01</samp> &nbsp; NordQueue</h3>
+      <p>Queue management and controlled access to Minecraft servers.</p>
+      <p><sub><samp>QUEUE / NETWORK / ACCESS</samp></sub></p>
+      <p><a href="https://github.com/NetGraniz/NordQueue"><samp>[ REPOSITORY → ]</samp></a></p>
+    </td>
+    <td width="500" valign="top">
+      <h3><samp>02</samp> &nbsp; NordBans</h3>
+      <p>Player ban management and server moderation.</p>
+      <p><sub><samp>MODERATION / BANS / ACCESS</samp></sub></p>
+      <p><a href="https://github.com/NetGraniz/NordBans"><samp>[ REPOSITORY → ]</samp></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="500" valign="top">
+      <h3><samp>03</samp> &nbsp; NordChat</h3>
+      <p>Chat management, communication and message filtering.</p>
+      <p><sub><samp>CHAT / FILTERING / COMMUNICATION</samp></sub></p>
+      <p><a href="https://github.com/NetGraniz/NordChat"><samp>[ REPOSITORY → ]</samp></a></p>
+    </td>
+    <td width="500" valign="top">
+      <h3><samp>04</samp> &nbsp; NordCommands</h3>
+      <p>Server command management and command access policies.</p>
+      <p><sub><samp>COMMANDS / PERMISSIONS / POLICY</samp></sub></p>
+      <p><a href="https://github.com/NetGraniz/NordCommands"><samp>[ REPOSITORY → ]</samp></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="500" valign="top">
+      <h3><samp>05</samp> &nbsp; NordPhantoms</h3>
+      <p>Server-side management of Minecraft phantom mechanics.</p>
+      <p><sub><samp>GAMEPLAY / PHANTOMS / WORLD</samp></sub></p>
+      <p><a href="https://github.com/NetGraniz/NordPhantoms"><samp>[ REPOSITORY → ]</samp></a></p>
+    </td>
+    <td width="500" valign="top">
+      <h3><samp>06</samp> &nbsp; NordFireworks</h3>
+      <p>A dedicated plugin for Minecraft firework mechanics.</p>
+      <p><sub><samp>GAMEPLAY / FIREWORKS / PLAYERS</samp></sub></p>
+      <p><a href="https://github.com/NetGraniz/NordFireworks"><samp>[ REPOSITORY → ]</samp></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="500" valign="top">
+      <h3><samp>07</samp> &nbsp; NordRegen</h3>
+      <p>World regeneration and maintenance tools for Minecraft servers.</p>
+      <p><sub><samp>WORLD / REGENERATION / MAINTENANCE</samp></sub></p>
+      <p><a href="https://github.com/NetGraniz/NordRegen"><samp>[ REPOSITORY → ]</samp></a></p>
+    </td>
+    <td width="500" valign="top">
+      <h3><samp>08</samp> &nbsp; NordControl</h3>
+      <p>Server administration and operational control tools.</p>
+      <p><sub><samp>ADMINISTRATION / CONTROL / OPERATIONS</samp></sub></p>
+      <p><a href="https://github.com/NetGraniz/NordControl"><samp>[ REPOSITORY → ]</samp></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" width="1000" valign="top">
+      <h3><samp>09</samp> &nbsp; NordStatus</h3>
+      <p>Server status, monitoring and visibility tools for Minecraft infrastructure.</p>
+      <p><sub><samp>MONITORING / STATUS / SERVER UX</samp></sub></p>
+      <p><a href="https://github.com/NetGraniz/NordStatus"><samp>[ REPOSITORY → ]</samp></a></p>
+    </td>
+  </tr>
 </table>
+
 
 <h2><img src="about-05.png" width="100%" alt="05 / README.txt — the way I build"></h2>
 
@@ -135,7 +184,7 @@
     <td width="1000" valign="top">
       <h3><samp>01</samp> &nbsp; About</h3>
       <p>Most projects include an English README, a clear licence, reproducible build instructions and downloadable releases when a binary is involved.</p>
-        <p><sub><samp>LESS FRICTION / FEWER DEPENDENCIES</samp></sub></p>
+      <p><sub><samp>LESS FRICTION / FEWER DEPENDENCIES</samp></sub></p>
     </td>
   </tr>
 </table>
