@@ -45,20 +45,6 @@
 
 <table>
   <tr>
-    <td width="500" valign="top">
-      <h3><samp>01</samp> &nbsp; Trip Cost</h3>
-      <p>Route, fuel, toll and per-person travel budget planning.</p>
-      <p><sub><samp>TRAVEL / CALCULATOR</samp></sub></p>
-      <p><a href="https://netgraniz.github.io/tripcalc/"><samp>[ PLAN → ]</samp></a></p>
-    </td>
-    <td width="500" valign="top">
-      <h3><samp>02</samp> &nbsp; Photo OCR</h3>
-      <p>Extract and clean text from images locally in the browser.</p>
-      <p><sub><samp>OCR / LOCAL PROCESSING</samp></sub></p>
-      <p><a href="https://netgraniz.github.io/Photo-OCR/"><samp>[ RECOGNISE → ]</samp></a></p>
-    </td>
-  </tr>
-  <tr>
     <td colspan="2" width="1000" valign="top">
       <h3><samp>03</samp> &nbsp; Kin Ledger</h3>
       <p>A private-by-default expense and salary tracker where each account can create a family workspace, plan recurring costs and keep personal income records.</p>
