@@ -47,14 +47,6 @@
 
 <table>
 <tr>
-<td colspan="2" valign="top">
-  <h3><samp>01</samp> &nbsp; P2P Call</h3>
-  <p>Private one-to-one browser video calls with TURN fallback.</p>
-  <p><sub><samp>WEBRTC / DURABLE OBJECTS</samp></sub></p>
-  <p><a href="https://p2p.nord-fjell.com"><samp>[ CALL → ]</samp></a></p>
-</td>
-</tr>
-<tr>
 <td width="50%" valign="top">
   <h3><samp>02</samp> &nbsp; Trip Cost</h3>
   <p>Route, fuel, toll and per-person travel budget planning.</p>
