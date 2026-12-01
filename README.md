@@ -32,10 +32,10 @@
   </tr>
   <tr>
     <td width="1000" valign="top">
-      <h3><samp>02</samp> &nbsp; Nord-Fjell</h3>
+      <h3><samp>02</samp> &nbsp; 0pen.cc</h3>
       <p>The home of a Java Minecraft server and its community.</p>
       <p><sub><samp>MINECRAFT / COMMUNITY / ELEVENTY</samp></sub></p>
-      <p><a href="https://nord-fjell.com"><samp>[ VISIT → ]</samp></a></p>
+      <p><a href="https://www.0pen.cc"><samp>[ VISIT → ]</samp></a></p>
     </td>
   </tr>
 </table>
@@ -73,7 +73,7 @@
   <h3><samp>04</samp> &nbsp; Kin Ledger</h3>
   <p>A private-by-default expense and salary tracker where each account can create a family workspace, plan recurring costs and keep personal income records.</p>
   <p><sub><samp>REACT / TYPESCRIPT / CLOUDFLARE WORKERS / D1</samp></sub></p>
-  <p><a href="https://expenses.nord-fjell.com"><samp>[ OPEN LEDGER → ]</samp></a></p>
+  <p><a href="https://nord-fjell.com"><samp>[ OPEN LEDGER → ]</samp></a></p>
 </td>
 </tr>
 </table>
