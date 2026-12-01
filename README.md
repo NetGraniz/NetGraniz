@@ -96,11 +96,17 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2" width="1000" valign="top">
+    <td width="500" valign="top">
       <h3><samp>04</samp> &nbsp; ASUS Keyboard Backlight</h3>
       <p>A lightweight utility for ASUS keyboard backlight control.</p>
       <p><sub><samp>WINDOWS / HARDWARE CONTROL</samp></sub></p>
       <p><a href="https://github.com/NetGraniz/asus-keyboard-backlight"><samp>[ REPOSITORY → ]</samp></a></p>
+    </td>
+    <td width="500" valign="top">
+      <h3><samp>05</samp> &nbsp; NordCursor</h3>
+      <p>A compact Windows utility with configurable idle pointer movement and sleep prevention.</p>
+      <p><sub><samp>AUTOHOTKEY V2 / WINDOWS / GDI+</samp></sub></p>
+      <p><a href="https://github.com/NetGraniz/NordCursor"><samp>[ REPOSITORY → ]</samp></a></p>
     </td>
   </tr>
 </table>
