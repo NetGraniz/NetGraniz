@@ -131,29 +131,27 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2" width="1000" valign="top">
-      <h3><samp>05</samp> &nbsp; NordWorld</h3>
-      <p>A unified Paper and Folia plugin for phantom behavior in the Overworld and End, and firework rocket cooldowns.</p>
-      <p><sub><samp>JAVA / PAPER / FOLIA / WORLD MECHANICS</samp></sub></p>
-      <p><a href="https://github.com/NetGraniz/NordWorld"><samp>[ REPOSITORY → ]</samp></a></p>
-    </td>
-  </tr>
-  <tr>
     <td width="500" valign="top">
-      <h3><samp>06</samp> &nbsp; NordRegen</h3>
+      <h3><samp>05</samp> &nbsp; NordRegen</h3>
       <p>World regeneration and maintenance tools for Minecraft servers.</p>
       <p><sub><samp>WORLD / REGENERATION / MAINTENANCE</samp></sub></p>
       <p><a href="https://github.com/NetGraniz/NordRegen"><samp>[ REPOSITORY → ]</samp></a></p>
     </td>
     <td width="500" valign="top">
-      <h3><samp>07</samp> &nbsp; NordControl</h3>
+      <h3><samp>06</samp> &nbsp; NordControl</h3>
       <p>Server administration and operational control tools.</p>
       <p><sub><samp>ADMINISTRATION / CONTROL / OPERATIONS</samp></sub></p>
       <p><a href="https://github.com/NetGraniz/NordControl"><samp>[ REPOSITORY → ]</samp></a></p>
     </td>
   </tr>
   <tr>
-    <td colspan="2" width="1000" valign="top">
+    <td width="500" valign="top">
+      <h3><samp>07</samp> &nbsp; NordWorld</h3>
+      <p>A unified Paper and Folia plugin for phantom behavior in the Overworld and End, and firework rocket cooldowns.</p>
+      <p><sub><samp>JAVA / PAPER / FOLIA / WORLD MECHANICS</samp></sub></p>
+      <p><a href="https://github.com/NetGraniz/NordWorld"><samp>[ REPOSITORY → ]</samp></a></p>
+    </td>
+    <td width="500" valign="top">
       <h3><samp>08</samp> &nbsp; NordStatus</h3>
       <p>Server status, monitoring and visibility tools for Minecraft infrastructure.</p>
       <p><sub><samp>MONITORING / STATUS / SERVER UX</samp></sub></p>
