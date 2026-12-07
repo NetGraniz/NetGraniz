@@ -27,7 +27,7 @@
       <h3><samp>01</samp> &nbsp; Quiet Mile</h3>
       <p>An endless procedural drive through a generated 3D landscape.</p>
       <p><sub><samp>THREE.JS / PROCEDURAL GENERATION</samp></sub></p>
-      <p><a href="https://netgraniz.github.io/roads/"><samp>[ DRIVE → ]</samp></a></p>
+      <p><a href="https://netgraniz.github.io/quiet-mile/"><samp>[ DRIVE → ]</samp></a></p>
     </td>
   </tr>
   <tr>
