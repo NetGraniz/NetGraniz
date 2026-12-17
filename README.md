@@ -21,14 +21,7 @@
 <table>
   <tr>
     <td width="1000" valign="top">
-      <h3><samp>01</samp> &nbsp; Quiet Mile</h3>
-      <p>An endless procedural drive through a generated 3D landscape.</p>
-      <p><a href="https://netgraniz.github.io/quiet-mile/"><samp>[ DRIVE → ]</samp></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="1000" valign="top">
-      <h3><samp>02</samp> &nbsp; 0pen.cc</h3>
+      <h3><samp>01</samp> &nbsp; 0pen.cc</h3>
       <p>The home of a Java Minecraft server and its community.</p>
       <p><a href="https://www.0pen.cc"><samp>[ VISIT → ]</samp></a></p>
     </td>
