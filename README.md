@@ -69,20 +69,6 @@
   </tr>
   <tr>
     <td width="500" valign="top">
-      <h3><samp>02</samp> &nbsp; SyncedVault</h3>
-      <p>Preview-first Dropbox synchronisation for Obsidian vaults.</p>
-      <p><sub><samp>OBSIDIAN / DROPBOX / SYNC</samp></sub></p>
-      <p><a href="https://github.com/NetGraniz/SyncedVault"><samp>[ REPOSITORY → ]</samp></a></p>
-    </td>
-    <td width="500" valign="top">
-      <h3><samp>03</samp> &nbsp; SyncedTrash</h3>
-      <p>A shared, recoverable trash system for Obsidian.</p>
-      <p><sub><samp>OBSIDIAN / DROPBOX / FILE RECOVERY</samp></sub></p>
-      <p><a href="https://github.com/NetGraniz/SyncedTrash"><samp>[ REPOSITORY → ]</samp></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="500" valign="top">
       <h3><samp>04</samp> &nbsp; ASUS Keyboard Backlight</h3>
       <p>A lightweight utility for ASUS keyboard backlight control.</p>
       <p><sub><samp>WINDOWS / HARDWARE CONTROL</samp></sub></p>
