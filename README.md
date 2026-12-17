@@ -68,7 +68,7 @@
     </td>
     <td width="500" valign="top">
       <h3><samp>05</samp> &nbsp; NordCursor</h3>
-      <p>A compact Windows utility with configurable idle pointer movement and sleep prevention.</p>
+      <p>Windows utility with idle pointer movement and sleep prevention.</p>
       <p><a href="https://github.com/NetGraniz/NordCursor"><samp>[ REPOSITORY → ]</samp></a></p>
     </td>
   </tr>
@@ -116,15 +116,10 @@
     </td>
   </tr>
   <tr>
-    <td width="500" valign="top">
+    <td colspan="2" width="1000" valign="top">
       <h3><samp>07</samp> &nbsp; NordWorld</h3>
       <p>A unified Paper and Folia plugin for phantom behavior in the Overworld and End, and firework rocket cooldowns.</p>
-      <p><a href="https://github.com/NetGraniz/NordWorld"><samp>[ REPOSITORY → ]</samp></a></p>
-    </td>
-    <td width="500" valign="top">
-      <h3><samp>08</samp> &nbsp; NordStatus</h3>
-      <p>Server status, monitoring and visibility tools for Minecraft infrastructure.</p>
-      <p><a href="https://github.com/NetGraniz/NordStatus"><samp>[ REPOSITORY → ]</samp></a></p>
+      <p><a href="https://netgraniz.github.io/NordWorld/"><samp>[ REPOSITORY → ]</samp></a></p>
     </td>
   </tr>
 </table>
