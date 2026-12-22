@@ -34,7 +34,7 @@
 <table>
   <tr>
     <td colspan="2" width="1000" valign="top">
-      <h3><samp>03</samp> &nbsp; Kin Ledger</h3>
+      <h3><samp>01</samp> &nbsp; Kin Ledger</h3>
       <p>A private-by-default expense and salary tracker where each account can create a family workspace, plan recurring costs and keep personal income records.</p>
       <p><a href="https://budget.netgraniz.com/"><samp>[ OPEN LEDGER → ]</samp></a></p>
     </td>
