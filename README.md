@@ -47,20 +47,13 @@
 
 <table>
   <tr>
-    <td colspan="2" width="1000" valign="top">
-      <h3><samp>01</samp> &nbsp; NordWall</h3>
-      <p>A lightweight animated wallpaper engine built specifically for Windows 11.</p>
-      <p><a href="https://github.com/NetGraniz/NordWall"><samp>[ REPOSITORY → ]</samp></a></p>
-    </td>
-  </tr>
-  <tr>
     <td width="500" valign="top">
-      <h3><samp>04</samp> &nbsp; ASUS Keyboard Backlight</h3>
+      <h3><samp>01</samp> &nbsp; ASUS Keyboard Backlight</h3>
       <p>A lightweight utility for ASUS keyboard backlight control.</p>
       <p><a href="https://github.com/NetGraniz/asus-keyboard-backlight"><samp>[ REPOSITORY → ]</samp></a></p>
     </td>
     <td width="500" valign="top">
-      <h3><samp>05</samp> &nbsp; NordCursor</h3>
+      <h3><samp>02</samp> &nbsp; NordCursor</h3>
       <p>Windows utility with idle pointer movement and sleep prevention.</p>
       <p><a href="https://github.com/NetGraniz/NordCursor"><samp>[ REPOSITORY → ]</samp></a></p>
     </td>
