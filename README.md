@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="cover.gif" width="100%" alt="NetGraniz — independent software projects. Pixel art desk with a CRT computer overlooking a Nordic night landscape.">
+  <img src="cover.gif" width="100%" alt="NetGraniz — independent software projects.">
 </p>
 
 <p align="center"><samp>WELCOME TO MY LITTLE CORNER OF THE WEB</samp></p>
@@ -12,7 +12,7 @@
 
 
 <p align="center">
-  <img src="about-00.gif" width="100%" alt="System ready. Small projects, useful depth. A slowly moving pixel loading bar reads: loading next idea.">
+  <img src="about-00.gif" width="100%" alt="System ready. Small projects, useful depth.">
 </p>
 
 
@@ -43,17 +43,13 @@
 
 
 
-<h2><img src="about-03.png" width="100%" alt="03 / Desktop lab — Windows and Obsidian tools"></h2>
+<h2><img src="about-03.png" width="100%" alt="03 / Desktop lab — Windows tools"></h2>
+
 
 <table>
   <tr>
-    <td width="500" valign="top">
-      <h3><samp>01</samp> &nbsp; ASUS Keyboard Backlight</h3>
-      <p>A lightweight utility for ASUS keyboard backlight control.</p>
-      <p><a href="https://github.com/NetGraniz/asus-keyboard-backlight"><samp>[ REPOSITORY → ]</samp></a></p>
-    </td>
-    <td width="500" valign="top">
-      <h3><samp>02</samp> &nbsp; NordCursor</h3>
+    <td width="1000" valign="top">
+      <h3><samp>01</samp> &nbsp; NordCursor</h3>
       <p>Windows utility with idle pointer movement and sleep prevention.</p>
       <p><a href="https://github.com/NetGraniz/NordCursor"><samp>[ REPOSITORY → ]</samp></a></p>
     </td>
